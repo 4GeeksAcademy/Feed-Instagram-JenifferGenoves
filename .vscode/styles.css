@@ -1,0 +1,53 @@
+body {
+  background: lightgrey;
+  margin: 0;
+}
+div {
+  box-sizing: border-box;
+}
+header {
+  background: white;
+  padding: 10px;
+}
+header h1 {
+  margin: 0;
+}
+div.post {
+  background: white;
+  margin-top: 10px;
+}
+div.post img {
+  width: 100%;
+}
+div.post .post-header {
+  display: flex;
+  justify-content: space-between;
+  /* background: lightblue; */
+  align-items: baseline;
+}
+div.post .post-header div:first-child {
+  flex: 8;
+  /* display: inline-block;
+  width: 80%; */
+}
+
+div.post .post-header div:last-child {
+  flex: 1;
+  /* display: inline-block;
+  width: 20%; */
+}
+
+div.post h2,
+div.post p {
+  padding: 10px;
+  margin: 0;
+}
+
+div.container {
+  width: 400px;
+  margin: auto;
+}
+
+span {
+  color: gray;
+}
